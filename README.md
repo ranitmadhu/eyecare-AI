@@ -1,6 +1,6 @@
 # EyeCare AI - FastAPI Bilateral Retinal Screening System
 
-High-accuracy bilateral retinal screening system migrated from Flask to **FastAPI** with asynchronous request handling, dual-eye ML pipeline support, Grad-CAM attention visualizer, SQLite persistent clinical history, and automated ReportLab PDF diagnostic reporting.
+High-accuracy bilateral retinal screening system  **FastAPI** with asynchronous request handling, dual-eye ML pipeline support, Grad-CAM attention visualizer, SQLite persistent clinical history, and automated ReportLab PDF diagnostic reporting.
 
 ---
 
